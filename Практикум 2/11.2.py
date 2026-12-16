@@ -1,6 +1,5 @@
 import math
 
-# Считываем данные по порядку, как в примерах на скриншоте
 xc = float(input())
 yc = float(input())
 r = float(input())

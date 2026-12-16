@@ -1,13 +1,6 @@
-out = "data error"
-
-try:
-    with open("input.txt", "r") as f:
-        a, b, c = [int(x) for x in f.read().split()]
-    out = str(a / b + c)
-except ZeroDivisionError:
-    out = "division by 0"
-except ValueError:
-    pass
-
-with open("output.txt", "w") as f:
-    f.write(out)
+with open('input3.txt', 'r') as f:
+    with open('output3.txt', 'w') as f2:
+        a=''
+        for s in f:
+            a=a+s[0]
+        f2.write(a)

@@ -1,18 +1,10 @@
-fin = open("input.txt", "r")
-lines = fin.readlines()
-fin.close()
-
-out = "ERROR"
 try:
-    n = int(lines[0].strip())
-    count = len(lines) - 1
-    if count == n:
-        out = "YES"
-    else:
-        out = "NO"
+    with open('input6.txt', 'r') as f:
+        with open('output6.txt', 'w') as f2:
+            s=f.readlines()
+            if int(s[0])==len(s)-1:
+                f2.write('YES')
+            else:
+                f2.write('NO')
 except ValueError:
-    out = "ERROR"
-
-fout = open("output.txt", "w")
-fout.write(out)
-fout.close()
+    print('ERROR')

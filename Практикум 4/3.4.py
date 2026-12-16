@@ -1,12 +1,6 @@
-fin = open("input.txt", "r")
-
-word = ""
-for line in fin:
-    if line != "":
-        word += line[0]
-
-fin.close()
-
-fout = open("output.txt", "w")
-fout.write(word)
-fout.close()
+with open('input3.txt', 'r') as f:
+    with open('output3.txt', 'w') as f2:
+        a=''
+        for s in f:
+            a=a+s[0]
+        f2.write(a)

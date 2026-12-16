@@ -1,9 +1,6 @@
-fin = open("input.txt", "r")
-fout = open("output.txt", "w")
-
-for line in fin:
-    if len(line.strip()) > 20:
-        fout.write(line)
-
-fin.close()
-fout.close()
+with open('input3.txt', 'r') as f:
+    with open('output3.txt', 'w') as f2:
+        a=''
+        for s in f:
+            a=a+s[0]
+        f2.write(a)

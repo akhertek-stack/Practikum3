@@ -1,9 +1,5 @@
-f = open("input.txt", "r")
-text = f.read()
-f.close()
-
-text = text.upper()
-
-f = open("output.txt", "w")
-f.write(text)
-f.close()
+with open('input1.txt', 'r', encoding='utf-8') as f1:
+    t = f1.read()
+t2 = t.upper()
+with open('output1.txt', 'w', encoding='utf-8') as f2:
+    f2.write(t2)

@@ -1,9 +1,5 @@
-fin = open("input.txt", "r")
-fout = open("output.txt", "w")
-
-for line in fin:
-    if line != "" and line[0] in "Aa":
-        fout.write(line)
-
-fin.close()
-fout.close()
+with open('input2.txt', 'r') as f:
+    with open('output2.txt', 'w') as f2:
+        for s in f:
+            if s[0]=='A'or s[0]=='a':
+                f2.write(s)

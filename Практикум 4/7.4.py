@@ -1,9 +1,6 @@
-f = open("input.txt", "r")
-lines = f.readlines()
-f.close()
-
-f = open("input.txt", "w")
-for line in lines:
-    if int(line) != 100:
-        f.write(line)
-f.close()
+with open('input7.txt','r') as f:
+    s=f.readlines()
+with open('input7.txt','w') as f:
+    for i in s:
+        if i.strip()!='100':
+            f.write(i)
